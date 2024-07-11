@@ -102,9 +102,9 @@ void bl31_plat_arch_setup(void)
 
 	/* Assign all the GPIO pins to non-secure world by default */
 #if defined(PLAT_imx95)
-	mmio_write_32(GPIO1_BASE + 0x10, 0xffffffff);
+	mmio_write_32(GPIO1_BASE + 0x10, 0xffff7fff);
 	mmio_write_32(GPIO1_BASE + 0x14, 0x3);
-	mmio_write_32(GPIO1_BASE + 0x18, 0xffffffff);
+	mmio_write_32(GPIO1_BASE + 0x18, 0xffff7fff);
 	mmio_write_32(GPIO1_BASE + 0x1c, 0x3);
 #endif
 
